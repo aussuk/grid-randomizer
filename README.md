@@ -173,6 +173,10 @@ Once the first HTML implementation is available:
 The intended implementation is client-side and should not require an
 account or send drawings to a server.
 
+OR
+
+Go to https://aussuk.github.io/grid-randomizer for the Github Pages' site.
+
 ## Contributing
 
 Ideas, bug reports, test cases, and algorithm improvements are welcome.
